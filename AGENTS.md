@@ -1,6 +1,6 @@
 # ig-event-agent — AGENTS.md
 
-Chrome extension (Plasmo) that extracts event info from Instagram saved collections using GPT-4.1 (caption + vision) and appends the results to Google Sheets. Personal single-user extension.
+Chrome extension (Plasmo) that extracts event info from Instagram saved collections using DeepSeek's `deepseek-flash` (caption + vision) and appends the results to Google Sheets. Personal single-user extension.
 
 ## Stack
 
